@@ -3,6 +3,39 @@
     <channel>
         <title>Pidi</title>
         <item>
+            <title>1.7.0</title>
+            <pubDate>Sat, 26 Dec 2026 17:25:33 -0600</pubDate>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pidi 1.7.0
+
+## Recording: Simultaneous Audio & Live Drawing
+
+- **Simultaneous microphone + system audio mixing** (direct build): enable both **System audio** and a **Microphone** in Recording options to mix both into one balanced 48 kHz stereo AAC track with soft-limiting so loud peaks never clip.
+- **Live drawing overlay** (direct build): toggle **Draw** on the floating recording bar when overlay effects are active to annotate directly on screen — strokes composite into the recording while the overlay itself stays excluded from capture. Press `Esc` or tap **Done** to return clicks to the app being recorded.
+
+## Video Editing & Presets
+
+- **Trim & Export…**: trim any recording non-destructively inside the Library video preview with Start/End sliders and export a new MP4 (leaving the original untouched).
+- **Combine Clips… reordering**: arrange selected clips in any order with Move Up / Move Down before combining them into a single recording.
+- **Preset shortcut clarity**: Settings → Shortcuts → Capture shows the saved preset label under each preset slot row, and the Launcher's Presets menu displays any bound shortcut beside the preset name.
+
+## Recall Sankey Timeline v2
+
+- Added quick **kind** (`All`, `Shots`, `Text`, `Video`) and **date-range** (`All`, `Today`, `7d`, `30d`) filter pills.
+- Added `↑`/`↓` app stepping controls right in the Apps header.
+- Upgraded **Left** and **Right** side drawers with stage-2 **Apps → Captures** Sankey ribbons.
+- Added best-effort window-title app inference for legacy captures missing capture-info metadata.
+
+## Step Capture Enabled
+
+- Exposed **Capture Steps…**, **Capture Step**, **Stop Step Capture**, and **Export Walkthrough…** in the direct build's menu bar menu.
+]]></description>
+            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.7.0/Pidi-1.7.0.dmg" length="16159629" type="application/octet-stream" sparkle:edSignature="h7bkte/kkpT8Z8dMd1Lgu0P8H2lrEkpD7cWAkKQ6+5vfiPdPZU+F4zT/HfSf05iZjPw5mfQqS8j2sE3277YNCQ=="/>
+        </item>
+        <item>
             <title>1.6.4</title>
             <pubDate>Sat, 26 Dec 2026 02:12:30 -0600</pubDate>
             <sparkle:version>42</sparkle:version>
@@ -45,22 +78,6 @@
 - **Check for Updates…** now brings Pidi to the front so Sparkle's dialog never opens behind other windows.
 ]]></description>
             <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.6.3/Pidi-1.6.3.dmg" length="16052621" type="application/octet-stream" sparkle:edSignature="cywcRRY0drbdQRp5memD5Ft1jqbMLtI/WV6De/HKuUSIUoR70m0te7+xSU+gZb+51ZbNCDn+t35ueonax2RuCQ=="/>
-        </item>
-        <item>
-            <title>1.6.2</title>
-            <pubDate>Fri, 25 Dec 2026 23:38:56 -0600</pubDate>
-            <sparkle:version>40</sparkle:version>
-            <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Pidi 1.6.2
-
-## Fix: Capture Anything on Screen with Hotkeys (Like macOS ⌘⇧4)
-
-- Capture hotkeys no longer close Pidi's **Launcher** before freezing the screen snapshot, so pressing your capture hotkey while the Launcher (or any Pidi window or right-click menu) is open captures exactly what is on screen at that instant.
-- Once the snapshot is frozen, the selector overlay takes focus and dismisses the Launcher cleanly out of your way while you select your area.
-]]></description>
-            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.6.2/Pidi-1.6.2.dmg" length="15914381" type="application/octet-stream" sparkle:edSignature="UTT0gr+iUVA6YwciH/McTiEgZObhKf37ZGUoEZ4HUfJdKsBe+16j1xsdEIxthohmhPzHjp/2QMegivpV3sczAw=="/>
         </item>
         <item>
             <title>1.4.0</title>
