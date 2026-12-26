@@ -3,6 +3,21 @@
     <channel>
         <title>Pidi</title>
         <item>
+            <title>1.7.1</title>
+            <pubDate>Sat, 26 Dec 2026 17:45:55 -0600</pubDate>
+            <sparkle:version>44</sparkle:version>
+            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pidi 1.7.1
+
+## Fix: Export & File Dialogs Appear Above Library
+
+- Fixed **Export…** and other save/open file pickers and alerts appearing behind the floating **History / Library** panel by activating Pidi and elevating modal dialogs above all floating panel levels (including top-docked level 26) via `ModalPresentation`.
+]]></description>
+            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.7.1/Pidi-1.7.1.dmg" length="16160653" type="application/octet-stream" sparkle:edSignature="/1oy/WJE4EuBzSPGgbHeKqLz2O/2LwLe9XQ2c6zDiRdrNj40qonZsS6640u5JK3HxLBBJKquT9RGfJtTb9yICw=="/>
+        </item>
+        <item>
             <title>1.7.0</title>
             <pubDate>Sat, 26 Dec 2026 17:25:33 -0600</pubDate>
             <sparkle:version>43</sparkle:version>
@@ -51,33 +66,6 @@
 - Kept the Launcher open until the screen snapshot freezes, matching macOS `⌘⇧4`, and wired the Launcher's **Auto** mode to display your bound shortcut automatically.
 ]]></description>
             <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.6.4/Pidi-1.6.4.dmg" length="16053133" type="application/octet-stream" sparkle:edSignature="uZ38jXnrhSk/mT07WGhGusrysCPQS5yg49ioieVcxq52310+/L4n2TuQRsQJa7Xfc6b6O+sUEtps/bXxKd83CA=="/>
-        </item>
-        <item>
-            <title>1.6.3</title>
-            <pubDate>Sat, 26 Dec 2026 01:53:09 -0600</pubDate>
-            <sparkle:version>41</sparkle:version>
-            <sparkle:shortVersionString>1.6.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Pidi 1.6.3
-
-## Recall-Style Timeline with Sankey Flow
-
-- Redesigned the Library **Timeline** with a Windows Recall-inspired layout: a draggable day slider connected by live **Sankey flow ribbons** to the apps you captured from, flowing straight into the captured items and preview viewer.
-- Captures now attribute to the **actual source app** (e.g. Figma, Antigravity, Chrome) using capture-info metadata instead of grouping screenshots under `"Pidi Capture"`. Older captures without metadata show as `"Unknown App"`.
-- Enabled Timeline across **all five panel alignments**: full 4-column Sankey flow in **Center**, a compact horizontal Sankey strip in **Top** and **Bottom**, and a stacked vertical Day → Apps → Captures layout in **Left** and **Right**.
-- Click any app node to filter captures to that app, hover to trace its flow, or drag along the left rail of the day slider to scrub across days.
-
-## Liquid Glass, Borders & Polish
-
-- Fixed the top-edge drawer blend by rendering `BlendedSurface` as a single continuous closed path with a 20 pt curve flare, explicit clipping, and a smooth top-edge ease-out fade gradient—eliminating the frosted side strips.
-- Eliminated the 1px black rectangular system border on **Center** mode, **Scrolling Capture HUD**, **Preview Floating Panel**, and **Pin Window** by switching to `.borderless` panels with continuous hosting-layer corner clipping and refreshed shadows.
-- Disabled redundant AppKit panel shadows on macOS 26+ Liquid Glass surfaces (**Countdown Overlay**, **Capture Actions**, **Splash**, and **Recording Bar** when using Clear Liquid Glass).
-- Unified continuous corner curves across cards, drawers, overlays, popovers, and inline editor badges.
-- Fixed the stretched `•••` header overflow menu and added compact sizing to Library filter menu buttons.
-- **Check for Updates…** now brings Pidi to the front so Sparkle's dialog never opens behind other windows.
-]]></description>
-            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.6.3/Pidi-1.6.3.dmg" length="16052621" type="application/octet-stream" sparkle:edSignature="cywcRRY0drbdQRp5memD5Ft1jqbMLtI/WV6De/HKuUSIUoR70m0te7+xSU+gZb+51ZbNCDn+t35ueonax2RuCQ=="/>
         </item>
         <item>
             <title>1.4.0</title>
