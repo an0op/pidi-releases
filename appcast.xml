@@ -3,6 +3,35 @@
     <channel>
         <title>Pidi</title>
         <item>
+            <title>1.8.0</title>
+            <pubDate>Sat, 26 Dec 2026 21:57:36 -0600</pubDate>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Pidi 1.8.0
+
+## Walkthrough Editor, Step Capture HUD, and Unified Capture Picker
+
+### Step Capture & Walkthroughs
+- **Walkthrough Review & Editor**: Stopping a step capture session (or selecting screenshots in Library → **Walkthrough…**) now opens an elevated editor window to edit the title and per-step captions, reorder steps, delete steps, and export as **self-contained HTML**, a **Markdown folder bundle** (`walkthrough.md` + `step-01.png`, …), or a **direct multi-page PDF**.
+- **Floating Step HUD & Global Hotkey**: A compact, borderless, non-activating Step HUD (`sharingType = .none`, excluded from captures) shows live step count with **Capture Step**, **Retake**, **Pause / Resume**, and **Stop**. Added an optional **Capture step (walkthrough)** global shortcut in **Settings → Shortcuts → Capture** (`unbound` by default).
+- **Auto-Captions & Numbered Step Badges**: Captions pre-fill from the captured app and window title (`App — Window`). Toggle **Numbered badges** to stamp crisp Lagoon teal `1, 2, 3…` badges onto exported images and PDFs.
+- **One-Click Redact All**: Scan every step on-device with `SensitiveTextAutoRedact` to conceal emails, tokens, card numbers, and other sensitive text before exporting.
+- **Retake Last Step & Pause / Resume**: Retake or pause mid-session directly from the Step HUD or controller without losing earlier steps.
+- **Library → Walkthrough…**: Select one or more screenshots in Library and click **Walkthrough…** to build a guide from existing captures.
+
+### Capture Screen & Area Picker Parity
+- Unified **Any Window Capture**, **Scrolling Capture** (including presets), **Instant OCR / QR**, **Editor Area Capture**, and **Step Capture** onto the flagship multi-screen `CaptureSelectorWindow` (`InteractiveCaptureController`). Every capture mode now shares the same overlay, hover highlights, magnifier loupe, pixel/color readout, hint bar, Escape handling, and pre-overlay freeze (preserving transient menus and the Launcher for OCR and editor area grabs too).
+- **Sticky magnifier lens**: Once the zoom loupe appears during capture (after resting briefly or pressing `M`), it now stays on as you move the pointer (or click **Reselect**) until you explicitly toggle it off with `M`.
+- **Architecture cleanup**: Added shared `PidiPanelFactory` for consistent borderless glass panels and continuous corners across HUDs/cards/overlays, and retired the legacy `RegionSelectorWindow` and `WindowPickerOverlay` files so every interactive capture flow uses `CaptureSelectorWindow`.
+
+### Included from 1.7.2
+- **Stop Step Capture** now opens the walkthrough flow instead of silently returning, and **Export Walkthrough…** (`status.exportWalkthrough`) appears in **More Captures** whenever exportable steps exist.
+]]></description>
+            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.8.0/Pidi-1.8.0.dmg" length="16201613" type="application/octet-stream" sparkle:edSignature="OO3Oh5A9f4SDcrRFHh/CdKLZU/goYHfZpotuGg8v4z4CTpDs328jR7aIpiCyVnWkVXiRExizByrWkd3xQGlgBA=="/>
+        </item>
+        <item>
             <title>1.7.1</title>
             <pubDate>Sat, 26 Dec 2026 17:45:55 -0600</pubDate>
             <sparkle:version>44</sparkle:version>
@@ -49,23 +78,6 @@
 - Exposed **Capture Steps…**, **Capture Step**, **Stop Step Capture**, and **Export Walkthrough…** in the direct build's menu bar menu.
 ]]></description>
             <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.7.0/Pidi-1.7.0.dmg" length="16159629" type="application/octet-stream" sparkle:edSignature="h7bkte/kkpT8Z8dMd1Lgu0P8H2lrEkpD7cWAkKQ6+5vfiPdPZU+F4zT/HfSf05iZjPw5mfQqS8j2sE3277YNCQ=="/>
-        </item>
-        <item>
-            <title>1.6.4</title>
-            <pubDate>Sat, 26 Dec 2026 02:12:30 -0600</pubDate>
-            <sparkle:version>42</sparkle:version>
-            <sparkle:shortVersionString>1.6.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Pidi 1.6.4
-
-## Global Auto Capture Shortcut
-
-- Added **Auto capture (window or area)** under **Pidi Settings → Shortcuts → Capture** (unbound by default so it never conflicts with your existing shortcuts).
-- Triggering it starts the same aim-and-click **Auto** capture flow as the Launcher's Capture disc — hover/click any window *or* drag an area in one step, without opening the Launcher first.
-- Kept the Launcher open until the screen snapshot freezes, matching macOS `⌘⇧4`, and wired the Launcher's **Auto** mode to display your bound shortcut automatically.
-]]></description>
-            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.6.4/Pidi-1.6.4.dmg" length="16053133" type="application/octet-stream" sparkle:edSignature="uZ38jXnrhSk/mT07WGhGusrysCPQS5yg49ioieVcxq52310+/L4n2TuQRsQJa7Xfc6b6O+sUEtps/bXxKd83CA=="/>
         </item>
         <item>
             <title>1.4.0</title>
