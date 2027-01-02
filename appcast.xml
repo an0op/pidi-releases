@@ -3,6 +3,15 @@
     <channel>
         <title>Pidi</title>
         <item>
+            <title>1.8.1</title>
+            <pubDate>Sat, 02 Jan 2027 01:05:24 -0600</pubDate>
+            <sparkle:version>51</sparkle:version>
+            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.8.1/Pidi-1.8.1.dmg" length="16352141" type="application/octet-stream" sparkle:edSignature="PXSCJL4Bw5VpjJeF6oP6LV9FNazHPyNvwx5qTQcbyXrR0yQ1IjABi3QsSURyXthLDnekBpCNg2XQw303ztIRCQ=="/>
+        </item>
+        <item>
             <title>1.8.0</title>
             <pubDate>Sat, 26 Dec 2026 21:57:36 -0600</pubDate>
             <sparkle:version>45</sparkle:version>
@@ -45,39 +54,6 @@
 - Fixed **Export…** and other save/open file pickers and alerts appearing behind the floating **History / Library** panel by activating Pidi and elevating modal dialogs above all floating panel levels (including top-docked level 26) via `ModalPresentation`.
 ]]></description>
             <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.7.1/Pidi-1.7.1.dmg" length="16160653" type="application/octet-stream" sparkle:edSignature="/1oy/WJE4EuBzSPGgbHeKqLz2O/2LwLe9XQ2c6zDiRdrNj40qonZsS6640u5JK3HxLBBJKquT9RGfJtTb9yICw=="/>
-        </item>
-        <item>
-            <title>1.7.0</title>
-            <pubDate>Sat, 26 Dec 2026 17:25:33 -0600</pubDate>
-            <sparkle:version>43</sparkle:version>
-            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Pidi 1.7.0
-
-## Recording: Simultaneous Audio & Live Drawing
-
-- **Simultaneous microphone + system audio mixing** (direct build): enable both **System audio** and a **Microphone** in Recording options to mix both into one balanced 48 kHz stereo AAC track with soft-limiting so loud peaks never clip.
-- **Live drawing overlay** (direct build): toggle **Draw** on the floating recording bar when overlay effects are active to annotate directly on screen — strokes composite into the recording while the overlay itself stays excluded from capture. Press `Esc` or tap **Done** to return clicks to the app being recorded.
-
-## Video Editing & Presets
-
-- **Trim & Export…**: trim any recording non-destructively inside the Library video preview with Start/End sliders and export a new MP4 (leaving the original untouched).
-- **Combine Clips… reordering**: arrange selected clips in any order with Move Up / Move Down before combining them into a single recording.
-- **Preset shortcut clarity**: Settings → Shortcuts → Capture shows the saved preset label under each preset slot row, and the Launcher's Presets menu displays any bound shortcut beside the preset name.
-
-## Recall Sankey Timeline v2
-
-- Added quick **kind** (`All`, `Shots`, `Text`, `Video`) and **date-range** (`All`, `Today`, `7d`, `30d`) filter pills.
-- Added `↑`/`↓` app stepping controls right in the Apps header.
-- Upgraded **Left** and **Right** side drawers with stage-2 **Apps → Captures** Sankey ribbons.
-- Added best-effort window-title app inference for legacy captures missing capture-info metadata.
-
-## Step Capture Enabled
-
-- Exposed **Capture Steps…**, **Capture Step**, **Stop Step Capture**, and **Export Walkthrough…** in the direct build's menu bar menu.
-]]></description>
-            <enclosure url="https://github.com/an0op/pidi-releases/releases/download/v1.7.0/Pidi-1.7.0.dmg" length="16159629" type="application/octet-stream" sparkle:edSignature="h7bkte/kkpT8Z8dMd1Lgu0P8H2lrEkpD7cWAkKQ6+5vfiPdPZU+F4zT/HfSf05iZjPw5mfQqS8j2sE3277YNCQ=="/>
         </item>
         <item>
             <title>1.4.0</title>
